@@ -2,8 +2,8 @@
 
 ## About
 
-Is module containing general definitions for creating maze structures, as well as a generator that will provide completed mazes according to user specifications. It is intended for maze designers because it will simplify the creation of multiple mazes for their projects.
-It takes a lot of time to come up with multiple mazes, they need to have starting and endpoints that are connected and reachable by a maze runner, they need to provide multiple paths to allow exploration, using the generator those concerns become second thought, all left to do once the structure is provided is drawing the maze.
+Module containing general definitions for creating maze structures, as well as a generator that will provide completed mazes according to user specifications. It is intended for maze designers because it will simplify the creation of multiple mazes for their projects.
+It takes a lot of time to come up with multiple mazes, they need to have starting and endpoints that are connected and reachable by a maze solver, they need to provide multiple paths to allow exploration, using the generator those concerns become second thought, all left to do once the structure is provided is drawing the maze.
 
 ## Use cases
 
@@ -13,4 +13,4 @@ The simplest most effective way to generate maze is by importing the generator f
 
 ### Manual creation
 
-For those uses that want to have a personalized maze, all the different maze pieces are available to import and there are helper methods that create complex pieces as required.
+Using creativity personalized mazes can be created manually, all the different maze pieces are available to combine, more over there are functions that help create smaller complex pieces as required.
