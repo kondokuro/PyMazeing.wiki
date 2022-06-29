@@ -23,12 +23,13 @@ Our basic structures are:
 * Link: represents the connection between structures of the maze, any of the following basic structures can have multiple links (this seems like a list with the same structure type all the time)
 
 * Area: represents the minimal space a hall is divided into.
-* * Links, contains all the areas this area is connected to
+ * Links, contains all the areas this area is connected to
+ * Is Portal, flag to identify if this area acts as entrance or exit of the maze
 
-* Hall:
-* * Areas, collection of all areas that are part of this hall
-* * Links, contains all the halls this hall is connected to?
+* Hall: represents a path in the maze.
+ * Areas, collection of all areas that are part of this hall
+ * Links, contains all the halls this hall is connected to?
 
-* Maze:
-* * Halls: collection of all halls in the maze
-* * Links: contains all the mazes this maze is connected to?
+* Maze: collection of interconnected halls to wonder around.
+ * Halls: collection of all halls in the maze
+ * Links: contains all the mazes this maze is connected to?
