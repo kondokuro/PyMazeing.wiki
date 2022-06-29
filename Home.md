@@ -20,8 +20,7 @@ Our basic structures are:
 
 * 
 
-* Link: represents the connection between structures of the maze, any of the following basic structures can have multiple links
-** (this seems like a list with the same structure type all the time)
+* Link: represents the connection between structures of the maze, any of the following basic structures can have multiple links (this seems like a list with the same structure type all the time)
 
 * Area: represents the minimal space a hall is divided into.
 ** Links, contains all the areas this area is connected to
