@@ -13,10 +13,23 @@ Using creativity personalized mazes can be created manually, all the different m
 
 ## Structures
 Generally speaking, a maze is composed of multiple corridors or halls. An area is the minimal space that a hall is divided into, this means that, to determine the length of a hall you count how many areas it has. Areas that belong to the same hall are connected to each other in sequence, in the same manner halls connect to each other. Multiple connected halls are the bases of a maze.
+
+Note that, these structures are not intended to provide the visual representation of the maze, this is left for the user to define.
+
 Our basic structures are:
 
-* Area
+* 
 
-* Hall
+* Link: represents the connection between structures of the maze, any of the following basic structures can have multiple links
+** (this seems like a list with the same structure type all the time)
 
-* Maze
+* Area: represents the minimal space a hall is divided into.
+** Links, contains all the areas this area is connected to
+
+* Hall:
+** Areas, collection of all areas that are part of this hall
+** Links, contains all the halls this hall is connected to?
+
+* Maze:
+** Halls: collection of all halls in the maze
+** Links: contains all the mazes this maze is connected to?
