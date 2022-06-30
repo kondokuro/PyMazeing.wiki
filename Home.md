@@ -18,7 +18,7 @@ Note that, these structures are not intended to provide the visual representatio
 
 Our basic structures are:
 
-* Portal: representation of an object that acts as an entrance/exit point of the maze
+#### Portal: representation of an object that acts as an entrance/exit point of the maze
  * type, entrance, exit
 
 * Link: represents the connection between structures of the maze, any of the basic structures can have multiple links to other structures but always of the same type, areas are linked to other areas while halls have links to other halls, if there are multiple mazes and they are connected to each other it would by a link.
