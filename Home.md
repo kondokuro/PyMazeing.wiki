@@ -18,29 +18,30 @@ Note that, these structures are not intended to provide the visual representatio
 
 Our basic structures are:
 
-### Portal
-Representation of an object that acts as an entrance/exit point of the maze
- * type, entrance, exit
-
 ### Link
 Represents the connection between structures of the maze, any of the basic structures can have multiple links to other structures but always of the same type, areas are linked to other areas while halls have links to other halls, if there are multiple mazes and they are connected to each other it would by a link.
 
+### ENUMS
+ * area type: entrance, exit, empty (a regular area)
+ * hall type: path (hall with entrance and exit areas), side track (hall with only entrance or exit area), dead end (this hall has neither an entrance nor an exit)
+
 ### Area
 Represents the minimal space a hall is divided into.
+ * ID
  * Links, contains all the external areas this area is connected to, those areas are not part of this area's hall
- * Portal, if the area has a portal it can be an entrance or an exit OR
- * Type, entrance, exit, room as an enum
+ * Type, entrance, exit, empty as the ENUM specification
  * Hall Id, the ID of the hall that owns the area (Design in progress)
- * Has Portal, helper method to quickly access if an area is an entrance or an exit (to avoid checking if portal is not None)
 
 ### Hall
 Represents a path in the maze.
+ * ID
  * Areas, collection of all areas that are part of this hall
  * Links, contains all the halls this hall is connected to (Design in progress)
- * Is Path, defines this hall as one that has an entrance and exit in its area collection OR
- * Type, main path, side path or dead end as an enum
+ * Type, calculated value from the ENUM specification
 
 ### Maze
 Collection of interconnected halls to wonder around.
+ * ID
  * Halls: collection of all halls in the maze
+ * Paths: collection of halls that are the main paths of the maze
  * Links: contains all the mazes this maze is connected to (Design in progress)
