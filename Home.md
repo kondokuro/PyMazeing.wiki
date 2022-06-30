@@ -18,29 +18,29 @@ Note that, these structures are not intended to provide the visual representatio
 
 Our basic structures are:
 
-### Portal: 
-representation of an object that acts as an entrance/exit point of the maze
+### Portal
+Representation of an object that acts as an entrance/exit point of the maze
  * type, entrance, exit
 
-### Link: 
-represents the connection between structures of the maze, any of the basic structures can have multiple links to other structures but always of the same type, areas are linked to other areas while halls have links to other halls, if there are multiple mazes and they are connected to each other it would by a link.
+### Link
+Represents the connection between structures of the maze, any of the basic structures can have multiple links to other structures but always of the same type, areas are linked to other areas while halls have links to other halls, if there are multiple mazes and they are connected to each other it would by a link.
 
-### Area: 
-represents the minimal space a hall is divided into.
+### Area
+Represents the minimal space a hall is divided into.
  * Links, contains all the external areas this area is connected to, those areas are not part of this area's hall
  * Portal, if the area has a portal it can be an entrance or an exit OR
  * Type, entrance, exit, room as an enum
  * Hall Id, the ID of the hall that owns the area (Design in progress)
  * Has Portal, helper method to quickly access if an area is an entrance or an exit (to avoid checking if portal is not None)
 
-### Hall: 
-represents a path in the maze.
+### Hall
+Represents a path in the maze.
  * Areas, collection of all areas that are part of this hall
  * Links, contains all the halls this hall is connected to (Design in progress)
  * Is Path, defines this hall as one that has an entrance and exit in its area collection OR
  * Type, main path, side path or dead end as an enum
 
-### Maze: 
-collection of interconnected halls to wonder around.
+### Maze
+Collection of interconnected halls to wonder around.
  * Halls: collection of all halls in the maze
  * Links: contains all the mazes this maze is connected to (Design in progress)
