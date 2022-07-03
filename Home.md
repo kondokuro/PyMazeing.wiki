@@ -12,7 +12,7 @@ The simplest most effective way to generate maze is by importing the generator f
 Using creativity personalized mazes can be created manually, all the different maze pieces are available to combine, more over there are functions that help create smaller complex pieces as required.
 
 ## Structures
-Generally speaking, a maze is composed of multiple corridors or halls, and so halls are divided into areas, which are the smallest space in a hall, this means that, the length of a hall will be based on the number of areas it has. Areas that belong to the same hall are connected to each other via links, in the same manner halls connect to each other. Multiple connected halls are a maze.
+Generally speaking, a maze is composed of multiple corridors or halls, and so halls are divided into areas, which are the smallest space in a hall, this means that, the length of a hall will be based on the number of areas it has. Areas that belong to different halls are connected to each other via links, in the same manner, halls also use links to represent the connection to each other. Multiple connected halls are a maze.
 
 Note that, these structures are not intended to provide the visual representation of the maze, this is left for the user to define.
 
@@ -28,7 +28,7 @@ Represents the connection between structures of the maze, any of the basic struc
 ### Area
 Represents the minimal space a hall is divided into.
  * ID
- * Links, contains all the external areas this area is connected to, those areas are not part of this area's hall
+ * Links, list containing all the external areas this area is connected to, those areas that are not part of this area's hall
  * Type, entrance, exit, empty as the ENUM specification
  * Hall Id, the ID of the hall that owns the area (Design in progress)
 
@@ -37,7 +37,8 @@ Represents a path in the maze.
  * ID
  * Areas, collection of all areas that are part of this hall
  * Links, contains all the halls this hall is connected to (Design in progress)
- * Type, calculated value from the ENUM specification
+ * Type, calculated value (based on area types in the collection) from the ENUM specification 
+ * Maze Id, the ID of the maze that owns this hall
 
 ### Maze
 Collection of interconnected halls to wonder around.
