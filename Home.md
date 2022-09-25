@@ -12,13 +12,6 @@ Specific areas would contain entrance or exit from the maze, used for defining t
 
 The complexity of the maze is based on the number of halls and how many branches each hall can have, as well as how long the halls are. 
 
-## Use cases
-### Automatic generation
-The simplest most effective way to generate maze is by importing the generator function and requesting a maze.
-
-### Manual creation
-Using creativity personalized mazes can be created manually, all the different maze pieces are available to combine, more over there are functions that help create smaller complex pieces as required.
-
 ## User Interface 
 
 From the wizard module use the conjure_maze function to obtain a maze instance. 
