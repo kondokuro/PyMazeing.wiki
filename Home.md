@@ -12,18 +12,6 @@ Specific areas would contain entrance or exit from the maze, used for defining t
 
 The complexity of the maze is based on the number of halls and how many branches each hall can have, as well as how long the halls are. 
 
-## User Interface 
-
-From the wizard module use the conjure_maze function to obtain a maze instance. 
-
-```python
-import wizard
-
-labyrinth = wizard.conjure_maze(total_portals, total_halls, min_hall_length, max_hall_length)
-```
-
-A simple function call returns the full maze structure. Alternatively, a maze can be constructed by using the more specific generator functions for the different maze sections, if the desire is to have more control over the shape of the maze.
-
 ## Technical Specification 
 
 Mazes are composed of halls, which are logically divided into areas, as the representation of the hall’s lenght, areas hold the information to indicate their location in the maze via coordinates.
